@@ -1,0 +1,275 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>原神-首页</title>
+<style>
+*{	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	text-align: center}
+body{font-family: sans-serif;}
+.section{width: 100%;}
+.section{height: 910px;
+	background: url("imgys/001bg3.jpg")}
+.header{background: #111111BF;
+	height: 66px;
+	width: 100%;
+	display: flex;
+	justify-content: space-around;
+	align-items: center;
+	position: relative;
+	padding: 0 0.5%;}
+.header ul {margin: 0;
+		padding: 0;
+		list-style: none;
+		display: flex;}
+.header ul li{float: left;position: relative;padding: 0px;}
+.dropdown-menu ul{display: block;}
+.dropdown-menu ul li{width: 250px;padding: 0 5px;}
+.dropdown-menu ul li a{
+		width: 250px;
+		color: white
+	}
+	.header ul li a{display:block;
+		width: 110px;
+		padding-top: 0;
+		font-size: 20px;
+		font-weight: bold;
+		text-align: center;
+		text-decoration: none;
+		color: white;}
+	.header ul li:hover .dropdown-menu{
+		display: block;
+		position: absolute;
+		left: 0;
+		top: 100%;
+		background: #111111BF}
+	.header ul li:hover.dropdown-menu ul{
+		display: block;
+		margin: 10px;
+		}
+.header ul li:hover.dropdown-menu ul li{width:150px;padding: 10px;}
+.dropdown-menu{display: none;}
+.header a:hover{color: pink;}
+.bg{width: 100%;height: 900px;
+	background: url("imgys/001bg1.jpg") no-repeat;}
+.section h3 {
+	padding-top: 300px;
+    position: relative;
+    font-size: 50px;
+    font-weight: 400;
+    text-align: center;
+	color: white;}
+#screen{width: 9999px;height: 9999px;
+	animation: 8s fdsafdaf infinite;}
+#screen img{float: left;}
+#tv{width:640px;
+	height:400px;
+	overflow: hidden;
+	float: left}
+@keyframes fdsafdaf{
+	0%{}
+	25%{transform: translateX(0px)}
+	50%{transform: translateX(-640px)}
+	75%{transform: translateX(-1280px)}
+	100%{transform: translateX(-1920px)}}
+.new{width: 640px;height: 400px;float: left;
+	background: #26120C9E}
+.new .news__tab__list {
+    display: flex;
+    align-items: flex-start;
+    width: 492px;
+    margin: 35px auto 0;
+    border-bottom: 3px solid rgba(255, 255, 255, 0.1);}
+.news__tab__list li{color: #ffd49f;}
+ul, li {list-style: none;
+	text-decoration: none;}
+.home .news__list {width: 492px;
+    margin: 0 auto;
+    height: 260px;
+    overflow: hidden;}
+.news__item p{color: white}
+.news__item {
+    position: relative;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: 50px;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.08);
+    box-sizing: content-box;
+    font-size: 16px;
+    color: #fff;}
+a {text-decoration: none;}
+.news__tab__item{
+    position: relative;
+    padding: 0 19px 12px;
+    font-size: 18px;
+    text-align: center;
+    cursor: pointer;}
+ul {display: block;
+    list-style-type: disc;
+    margin-block-start: 1em;
+    margin-block-end: 1em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+    padding-inline-start: 40px;
+    unicode-bidi: isolate;}
+.city {width: 100%;
+	margin-top: 0px}
+.city__list{padding-left: 0px;
+	margin-top: 0px;
+	margin-bottom: 0px;}
+.city__list-item {position: relative;
+    width: 100%;
+    height: 260px;
+    background: center no-repeat;
+    background-size:1920px 260px;
+    cursor: pointer;
+    overflow: hidden;}
+.city__list-bg1{height: 260px;
+	background: url("imgys/001md1.jpg")no-repeat;}
+.city__list-bg1:hover{transform: scale(1.1);}
+.city__list-bg2{height: 260px;
+	background: url("imgys/001ly1.jpg")no-repeat;}
+.city__list-bg2:hover{transform: scale(1.1);}
+.city__list-bg3{height: 260px;
+	background: url("imgys/001dq1.jpg")no-repeat;}
+.city__list-bg3:hover{transform: scale(1.1);}
+.city__list-bg4{height: 260px;
+	background: url("imgys/001xm1.jpg")no-repeat;}
+.city__list-bg4:hover{transform: scale(1.1);}
+.city__list-bg5{height: 260px;
+	background: url("imgys/001fd1.jpg")no-repeat;}
+.city__list-bg5:hover{
+		transform: scale(1.1);}
+.city .city__list-item p, .city .city__list-item a {
+    display: inline-block;
+    position: relative;
+    z-index: 3;
+    font-size: 36px;
+    color: #fff;
+    line-height: 260px;
+    width: 100%;
+    height: 260px;
+    background: url("imgys/logo2.png")center no-repeat;
+    background-size: 132px;
+    text-align: center;
+    text-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+    margin: 0 !important;
+    overflow: hidden;}
+	.city__list-item:hover{
+		border: 5px solid white;
+	}
+.footerbox{margin-top: 0px;}
+.footerbox p{border: 0;padding:10px 0;
+	margin: 0 0 0 0;
+	float: left;
+	font-size: 14px;}
+</style>
+</head>
+<body>
+<div class="header">
+	<a href="ys-6.html" target="_blank"><img src="imgys/logo.png"></a>
+	<ul>
+		<li><a href="ys-1.html" target="_blank">首页</a></li>
+		<li><a href="ys-5.html" target="_blank">新闻</a></li>
+		<li><a href="ys-3.html" target="_blank">角色</a>
+			<div class="dropdown-menu">
+				<ul>
+					<li><a>天赋</a></li>
+					<li><a>武器</a></li>
+					<li><a href="ys-4.html" target="_blank">圣遗物</a></li>
+				</ul>
+			</div>
+		</li>
+		<li><a href="ys-2.html" target="_blank">世界</a></li>
+		<li><a href="https://ys.mihoyo.com/main/manga" target="_blank">漫画</a></li>
+		<li><a href="https://act.mihoyo.com/ys/event/community-content-collection/index.html?game_biz=hk4e_cn&mhy_presentation_style=fullscreen&mhy_auth_required=true&mhy_hide_status_bar=true&utm_source=gw&utm_medium=ys&utm_campaign=sns" target="_blank">社区</a></li>
+		<li><a href="https://webstatic.mihoyo.com/ys/event/tcgmatch/index.html?game_biz=hk4e_cn#/news" target="_blank">赛事</a></li>
+		<li style="float: right"><a href="ys-7.html" target="_blank">
+			<img src="imgys/logo5.png" width="30px" height="30px" style="margin-left: 50px"></a></li>
+	</ul>
+</div>
+<div class="bg">
+	<div style="padding-top: 500px">			
+		<video src="imgys/002.mp4" width="400px" height="300px" poster="imgys/003md1.jpg" autoplay controls preload></video><br>
+	</div>
+</div>
+<div class="section">
+	<div>
+		<h3>
+			新闻咨询
+		</h3>
+	</div>
+	<div class="lb" style="margin-left: 50px">
+		<div id="tv">
+			<div id="screen">
+				<img src="imgys/001lb1.jpg" width="640px">
+				<img src="imgys/001lb2.jpg" width="640px">
+				<img src="imgys/001lb3.jpg" width="640px">
+				<img src="imgys/001lb4.jpg" width="640px">
+			</div>
+		</div>
+		<div class="new">
+			<ul class="news__tab__list">
+				<li class="news__tab__item">最新</li>
+				<li class="news__tab__item">新闻</li>
+				<li class="news__tab__item">公告</li>
+				<li class="news__tab__item">活动</li>
+			</ul>
+			<ul class="new__list">
+				<li class="news__item"><a href="ys-5.html" target="_blank"><p>《原神》「神铸赋形」活动祈愿现已开启，「单手剑·赦罪」</p></a></li>
+				<li class="news__item"><a href="https://ys.mihoyo.com/main/news/detail/123947" target="_blank"><p>《原神》「敕诫枢谋」活动祈愿现已开启</p></a></li>
+				<li class="news__item"><a href="https://ys.mihoyo.com/main/news/detail/123946" target="_blank"><p>《原神》「流霆贯夜」活动祈愿现已开启</p></a></li>
+				<li class="news__item"><a href="https://ys.mihoyo.com/main/news/detail/124143" target="_blank"><p>《原神》PC启动器更新说明</p></a></li>
+				<li class="news__item"><a href="https://ys.mihoyo.com/main/news/detail/124128" target="_blank"><p>「七圣召唤」热斗模式：奇策竞驰</p></a></li>
+			</ul>
+		</div>
+	</div>
+</div>
+<div class="city">
+	<ul class="city__list">
+		<li class="city__list-item">
+			<div class="city__list-bg1">
+				<a href="https://ys.mihoyo.com/main/character/mondstadt?char=0" target="_blank"><p>蒙德城</p></a>
+			</div>
+		</li>
+		<li class="city__list-item">
+			<div class="city__list-bg2">
+				<a href="https://ys.mihoyo.com/main/character/liyue?char=0" target="_blank"><p>璃月港</p></a>
+			</div>
+		</li>
+		<li class="city__list-item">
+			<div class="city__list-bg3">
+				<a href="ys-3.html" target="_blank"><p>稲妻城</p></a>
+			</div>
+		</li>
+		<li class="city__list-item">
+			<div class="city__list-bg4">
+				<a href="https://ys.mihoyo.com/main/character/sumeru?char=0" target="_blank"><p>须弥城</p></a>
+			</div>
+		</li>
+		<li class="city__list-item">
+			<div class="city__list-bg5">
+				<a href="https://ys.mihoyo.com/main/character/fontaine?char=0" target="_blank"><p>枫丹廷</p></a>
+			</div>
+		</li>
+	</ul>
+</div>
+<div class="footerbox" style="background:#111111;height: 240px">
+	<div style="width: 40%;height: 100%; float: left;align-items: left"><img src="imgys/logo4.png" style="width: 120px;height: 42px;margin:100px 0 0 100px;float: left"><span style="font-size: 50px;color: white;margin:85px 25px 0 25px;float: left">|</span>
+	<h1><img src="imgys/logo3.png" style="width: 120px;height: 80px;float: left;margin-top: 75px"></h1></div>
+	<div style="width:60%;height:240px;margin-top: 5px;float: left">
+	  <p style="width: 100%;color: white;text-align:left;padding-right: 40px"><b>用户协议| 隐私政策| 儿童隐私政策| 自律公约| 成长关爱| 关于我们| 联系我们| 加入我们</b><br>
+	   健康游戏忠告：抵制不良游戏，拒绝盗版游戏。注意自我保护，谨防受骗上当。适度游戏益脑，沉迷游戏伤身。合理安排时间，享受健康生活。<br>
+	   沪公网安备31010402001113号|增值电信业务经营许可证：沪B2-20190555<br>
+	   沪ICP备19018275号-4 | 沪网文〔2022〕1334-052号 | 国新出审【2019】2978号<br>
+	  互联网违法不良信息举报邮箱: tousu@service.mihoyo.com 互联网违法不良信息举报电话: 021-60371750 （工作时间：每天10点 - 20点）<br>
+	  亲爱的市民朋友，上海警方反诈劝阻电话“962110”系专门针对避免您财产被骗受损而设，请您一旦收到来电，立即接听<br>
+	  未成年成长关爱热线：021-60371740 （服务时间：8:00-23:00）<br>
+	  © 2020 米哈游版权所有 | 上海米哈游影铁科技有限公司 客服电话：400-666-6312</p>
+    </div>
+</div>
+</body>
+</html>

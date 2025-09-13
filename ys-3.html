@@ -1,0 +1,237 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>原神-角色</title>
+<style>
+*{
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	text-align: center}
+body{
+	font-family: sans-serif;
+	}
+.header{background: #111111BF;
+	height: 66px;
+	width: 100%;
+	display: flex;
+	justify-content: space-around;
+	align-items: center;
+	position: relative;
+	padding: 0 0.5%;}
+.header ul {
+		margin: 0;
+		padding: 0;
+		list-style: none;
+		display: flex;}
+.header ul li{float: left;
+	position: relative;
+	padding: 0px;}
+.header ul li a{display:block;
+	width: 110px;
+	padding-top: 0;
+	font-size: 20px;
+	font-weight: bold;
+	text-align: center;
+	text-decoration: none;
+	color: white;}
+.header a:hover{color: pink;}
+.section{
+	width: 100%;
+	height: 730px;}
+.section-bg{
+	background-image:url("imgys/003dq1.jpg");
+	position: absolute;
+    top: 66px;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background-position: center;
+    background-size: cover;
+    transform-origin: center;}
+.section-bg>ul{
+	width: 200px;
+	height: 70%;
+	padding: 187px 0 0;
+	float: left}
+.section-bg>ul li{
+    width: 200px;
+    height: 54px;
+	text-shadow: none;
+    padding-left: 70px;
+	padding-top: 15px;
+    background: left center no-repeat;
+    background-size:370px 54px;
+    pointer-events: none;
+    background-image: url("imgys/003logo2.jpg");}
+.section-bg>ul a{
+	float: left;
+	font-size: 18px;
+	display: inline-block;
+	height: 54px; 
+    color: #fff;
+    cursor: pointer;
+	padding: 15px 0px 15px 0px;
+	text-decoration: none;}
+.main{
+    position: relative;
+    width: 100%;
+    height: 60%;
+    background: url("imgys/003dq5.png") no-repeat;
+    background-position: center bottom;
+    background-size: auto 100vh;}
+.text{
+	width: 400px;
+	height:400px;
+	float: left;}
+.mz{width: 350px;}
+.cv{
+	width:  250px;
+	height:  54px;
+	background: #CCA574 url("imgys/003dq3.png") no-repeat;
+	background-size: 54px;}
+.yy{
+	padding-left: 0px;
+	margin-left: 0px;
+	width: 250px;}
+.yy audio{
+	width: 250px;
+	height:20px;}
+.ms{
+	width: 100%;
+	hieght:70px;
+	background: rgba(1,1,1,0.5) url("imgys/003dq4.png")no-repeat;
+	background-size: 20px;
+	background-position: 10px 10px;
+	padding-top: 10px;
+	padding-bottom: 10px;}
+.ms p{
+	color: white;
+	line-height: 30px;}
+.text img{
+	height: 108px;
+	width: 400px;}
+.line{
+	background: #E3BC8C;
+	width: 180px;
+	height: 4px;
+	margin-top: 100px;}
+.js{width: 100%;
+	height: 100px;
+	float: left;
+	margin-bottom: 50px;}
+.js{ width: 100% ;height: 220px;overflow: hidden;}
+.js ul{width:100%;list-style: none;
+	padding-left: 6.5%;
+	padding-top: 10px}
+.js ul li{width: 190px;height: 220px;margin-right: 10px;float: left;}
+.js ul li a{width:180px;height:210px;display: block;
+	border: 1px solid #ddd;padding: 4px;
+	text-decoration: none;}
+.js a{
+	background: white;
+	color: black;
+	font-size: 22px;}
+.js ul li a img{width: 170px;height: 170px;display: block;border: 0;}
+.js ul li a:hover{border: 1px solid #5abfff;}
+.footerbox{
+	margin-top: 0px;}
+.footerbox p{border: 0;
+	padding:10px 0;
+	margin: 0 0 0 0;
+	float: left;
+	font-size: 14px;}
+</style>
+<script src="js/min.js"></script>
+<script> 
+function autoScroll(obj){  
+	$(obj).find("ul").animate({  
+		marginLeft : "-191px"  
+	},400,function(){  
+		$(this).css({marginLeft : "0px"}).find("li:first").appendTo(this);  
+	})  
+}  
+$(function(){  
+	setInterval('autoScroll(".js")',3000);
+})     
+</script>
+</head>
+
+<body>
+<div class="header">
+	<a href="ys-6.html" target="_blank"><img src="imgys/logo.png"></a>
+	<ul>
+		<li><a href="ys-1.html" target="_blank">首页</a></li>
+		<li><a href="ys-5.html" target="_blank">新闻</a></li>
+		<li><a href="ys-3.html" target="_blank">角色</a></li>
+		<li><a href="ys-2.html" target="_blank">世界</a></li>
+		<li><a href="https://ys.mihoyo.com/main/manga" target="_blank">漫画</a></li>
+		<li>
+			<a href="https://act.mihoyo.com/ys/event/community-content-collection/index.html?game_biz=hk4e_cn&mhy_presentation_style=fullscreen&mhy_auth_required=true&mhy_hide_status_bar=true&utm_source=gw&utm_medium=ys&utm_campaign=sns" target="_blank">社区
+			</a>
+		</li>
+		<li><a href="https://webstatic.mihoyo.com/ys/event/tcgmatch/index.html?game_biz=hk4e_cn#/news" target="_blank">赛事</a></li>
+		<li style="float: right">
+			<a href="ys-7.html" target="_blank">
+				<img src="imgys/logo5.png" width="30px" height="30px" style="margin-left: 50px">
+			</a>
+		</li>
+	</ul>
+</div>
+<div class="section">
+	<div class="section-bg">
+		<ul><a href="https://ys.mihoyo.com/main/character/mondstadt?char=0" target="_blank"><li>蒙德城</li></a>
+			<a href="https://ys.mihoyo.com/main/character/liyue?char=0" target="_blank"><li>璃月港</li></a>
+			<a href="https://ys.mihoyo.com/main/character/inazuma?char=0" target="_blank"><li>稲妻城</li></a>
+			<a href="https://ys.mihoyo.com/main/character/sumeru?char=0" target="_blank"><li>须弥城</li></a>
+			<a href="https://ys.mihoyo.com/main/character/fontaine?char=0" target="_blank"><li>枫丹廷</li></a>
+		</ul>
+		<div class="main">
+			<div class="text">
+				<div class="line"></div>
+				<div class="mz">
+					<img src="imgys/003dq2.png">
+				</div>
+				<div class="cv">
+					<div style="color: white;font-size: 26px;padding-top: 9px">CV:小N
+					</div>
+				</div>
+				<div class="yy">
+					<audio src="imgys/lh.mp3" autoplay controls></audio>
+				</div>
+				<div class="ms">
+					<p style="padding-left:30px">稻妻「社奉行」神里家的大小姐。端庄文雅，聪慧坚韧。</p>
+					<p>待人接物真诚又得体，深受稻妻民众爱戴，贵有「白鹭公主」之名。</p>
+				</div>
+			</div>
+			<div><img src="imgys/003dq1.png" width="700px" height="450px" style="padding-right: 0px"></div>
+		</div>
+		<div class="js">
+		<ul>
+			<li><a href="https://ys.mihoyo.com/main/character/inazuma?char=0" target="_blank"><img src="imgys/003dqjs1.jpg"><p>神里凌华</p></a></li>
+			<li><a href="https://ys.mihoyo.com/main/character/inazuma?char=0" target="_blank"><img src="imgys/003dqjs2.jpg"><p>宵宫</p></a></li>
+			<li><a href="https://ys.mihoyo.com/main/character/inazuma?char=0" target="_blank"><img src="imgys/003dqjs3.jpg"><p>雷电将军</p></a></li>
+			<li><a href="https://ys.mihoyo.com/main/character/inazuma?char=0" target="_blank"><img src="imgys/003dqjs4.jpg"><p>九条裟罗</p></a></li>
+			<li><a href="https://ys.mihoyo.com/main/character/inazuma?char=0" target="_blank"><img src="imgys/003dqjs5.jpg"><p>珊瑚宫心海</p></a></li>
+			<li><a href="https://ys.mihoyo.com/main/character/inazuma?char=0" target="_blank"><img src="imgys/003dqjs6.jpg"><p>八重神子</p></a></li>
+		</ul>
+	</div>
+	</div>
+</div>
+<div class="footerbox" style="background:#111111;height: 240px">
+	<div style="width: 40%;height: 100%; float: left;align-items: left"><img src="imgys/logo4.png" style="width: 120px;height: 42px;margin:100px 0 0 100px;float: left"><span style="font-size: 50px;color: white;margin:85px 25px 0 25px;float: left">|</span>
+	<h1><img src="imgys/logo3.png" style="width: 120px;height: 80px;float: left;margin-top: 75px"></h1></div>
+	<div style="width:60%;height:240px;margin-top: 5px;float: left">
+	  <p style="width: 100%;color: white;text-align:left;padding-right: 40px"><b>用户协议| 隐私政策| 儿童隐私政策| 自律公约| 成长关爱| 关于我们| 联系我们| 加入我们</b><br>
+	   健康游戏忠告：抵制不良游戏，拒绝盗版游戏。注意自我保护，谨防受骗上当。适度游戏益脑，沉迷游戏伤身。合理安排时间，享受健康生活。<br>
+	   沪公网安备31010402001113号|增值电信业务经营许可证：沪B2-20190555<br>
+	   沪ICP备19018275号-4 | 沪网文〔2022〕1334-052号 | 国新出审【2019】2978号<br>
+	  互联网违法不良信息举报邮箱: tousu@service.mihoyo.com 互联网违法不良信息举报电话: 021-60371750 （工作时间：每天10点 - 20点）<br>
+	  亲爱的市民朋友，上海警方反诈劝阻电话“962110”系专门针对避免您财产被骗受损而设，请您一旦收到来电，立即接听<br>
+	  未成年成长关爱热线：021-60371740 （服务时间：8:00-23:00）<br>
+	  © 2020 米哈游版权所有 | 上海米哈游影铁科技有限公司 客服电话：400-666-6312</p>
+    </div>
+</div>
+</body>
+</html>
